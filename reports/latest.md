@@ -1,32 +1,39 @@
-# COT Weekly, report as of 2026-12-08
+# COT Weekly, report as of 2026-12-16
 
-24 commodities tracked. 8 at a positioning extreme (3 crowded long, 5 crowded short). Biggest shift: Corn -25,920 contracts.
+24 commodities tracked. 9 at a positioning extreme (3 crowded long, 6 crowded short). Biggest shift: Corn -75,656 contracts.
 
 ## Crowded long
 
 At these levels the accelerant points down: a break lower would meet mechanical selling from exiting spec longs, while further upside needs new buyers -- specs have little room left to add. Which scenario arrives is the coin flip the footer describes; its speed is not.
 
-- **Rough Rice**: 95th pct of 1,875wk, net +32.4% of open interest, +55 contracts this wk
-- **Soybean Meal**: 95th pct of 1,913wk, net +29.0% of open interest, -5,050 contracts this wk
-- **Gold**: 91st pct of 1,912wk, net +45.5% of open interest, +9,022 contracts this wk
+- **Rough Rice**: 92nd pct of 1,876wk, net +29.2% of open interest, -462 contracts this wk
+- **Gold**: 92nd pct of 1,913wk, net +46.1% of open interest, +8,297 contracts this wk
+- **Soybean Meal**: 90th pct of 1,914wk, net +25.4% of open interest, -24,489 contracts this wk
 
 ## Crowded short
 
 At these levels the accelerant points up: a bounce can be amplified by spec short-covering, while further downside needs new sellers -- specs have little room left to add. Which scenario arrives is the coin flip the footer describes; its speed is not.
 
-- **Class III Milk**: 0th pct of 1,485wk, net -33.6% of open interest, +699 contracts this wk
-- **Lean Hogs**: 2nd pct of 1,913wk, net -25.2% of open interest, +3,231 contracts this wk
-- **Palladium**: 4th pct of 1,838wk, net -44.8% of open interest, +887 contracts this wk
-- **Wheat (HRW)**: 5th pct of 1,913wk, net -12.1% of open interest, -2,528 contracts this wk
-- **Feeder Cattle**: 6th pct of 1,913wk, net -9.9% of open interest, -3,391 contracts this wk
+- **Class III Milk**: 1st pct of 1,486wk, net -31.8% of open interest, +83 contracts this wk
+- **Lean Hogs**: 3rd pct of 1,914wk, net -20.5% of open interest, +13,643 contracts this wk
+- **Wheat (HRW)**: 4th pct of 1,914wk, net -12.8% of open interest, -1,883 contracts this wk
+- **Palladium**: 4th pct of 1,839wk, net -44.4% of open interest, -963 contracts this wk
+- **Feeder Cattle**: 7th pct of 1,914wk, net -9.3% of open interest, +339 contracts this wk
+- **Platinum**: 10th pct of 1,913wk, net +1.9% of open interest, -1,531 contracts this wk
+
+## Fragility watch
+
+Positioning at an extreme while open interest contracts sharply -- the crowd is one-sided and the market it would have to exit through is shrinking.
+
+- **Platinum**: crowded short (10th pct) with open interest -8.6% this week, a bottom-decile contraction for this market
 
 ## Biggest shifts this week
 
-- **Corn**: 28th pct of 1,913wk, net -0.2% of open interest, -25,920 contracts this wk
-- **Soybeans**: 60th pct of 1,913wk, net +15.4% of open interest, -13,979 contracts this wk
-- **Live Cattle**: 26th pct of 1,913wk, net +6.0% of open interest, -10,841 contracts this wk
-- **Gold**: 91st pct of 1,912wk, net +45.5% of open interest, +9,022 contracts this wk
-- **Cotton**: 78th pct of 1,911wk, net +23.8% of open interest, +7,542 contracts this wk
+- **Corn**: 18th pct of 1,914wk, net -4.3% of open interest, -75,656 contracts this wk
+- **Soybean Meal**: 90th pct of 1,914wk, net +25.4% of open interest, -24,489 contracts this wk
+- **Soybeans**: 57th pct of 1,914wk, net +14.0% of open interest, -13,711 contracts this wk
+- **Lean Hogs**: 3rd pct of 1,914wk, net -20.5% of open interest, +13,643 contracts this wk
+- **WTI Crude**: 28th pct of 1,912wk, net +1.6% of open interest, -13,086 contracts this wk
 
 ## All commodities
 
@@ -34,30 +41,30 @@ Percentile ranks net position as a share of open interest, so it is not distorte
 
 | Commodity | Sector | Net contracts | % of OI | vs prior wk | OI (wk) | Percentile | History | Price (wk) | Price (13wk) | 52wk range |
 |---|---|---|---|---|---|---|---|---|---|---|
-| Rough Rice | Grains | +4,853 | +32.4% | +55 | -0.7% | 95th | 1,875wk | n/a | n/a | n/a |
-| Soybean Meal | Grains | +165,222 | +29.0% | -5,050 | -1.6% | 95th | 1,913wk | n/a | n/a | n/a |
-| Gold | Metals | +160,260 | +45.5% | +9,022 | +0.8% | 91st | 1,912wk | n/a | n/a | n/a |
-| RBOB Gasoline | Energy | +67,512 | +20.9% | +1,743 | +2.2% | 80th | 1,911wk | n/a | n/a | n/a |
-| Cotton | Softs | +83,406 | +23.8% | +7,542 | +4.4% | 78th | 1,911wk | n/a | n/a | n/a |
-| Soybeans | Grains | +154,013 | +15.4% | -13,979 | -0.6% | 60th | 1,913wk | n/a | n/a | n/a |
-| Copper | Metals | +11,751 | +4.1% | +3,552 | +0.4% | 49th | 1,912wk | n/a | n/a | n/a |
-| Sugar | Softs | +115,493 | +10.3% | -4,887 | -0.1% | 46th | 1,907wk | n/a | n/a | n/a |
-| NY Harbor ULSD | Energy | +6,524 | +2.4% | -1,071 | +7.1% | 44th | 1,910wk | n/a | n/a | n/a |
-| Soybean Oil | Grains | +24,027 | +4.0% | +3,946 | +3.2% | 41st | 1,913wk | n/a | n/a | n/a |
-| Coffee | Softs | +5,975 | +4.4% | -2 | -2.2% | 40th | 1,907wk | n/a | n/a | n/a |
-| WTI Crude | Energy | +41,910 | +2.3% | +320 | +0.5% | 31st | 1,911wk | n/a | n/a | n/a |
-| Corn | Grains | -3,939 | -0.2% | -25,920 | +0.0% | 28th | 1,913wk | n/a | n/a | n/a |
-| Live Cattle | Livestock | +17,444 | +6.0% | -10,841 | -1.6% | 26th | 1,913wk | n/a | n/a | n/a |
-| Silver | Metals | +12,627 | +11.0% | -1,900 | +6.3% | 24th | 1,912wk | n/a | n/a | n/a |
-| Wheat (SRW) | Grains | -60,840 | -11.9% | -2,456 | +6.0% | 18th | 1,913wk | n/a | n/a | n/a |
-| Natural Gas | Energy | -254,531 | -16.3% | +2,722 | -2.1% | 15th | 1,809wk | n/a | n/a | n/a |
-| Cocoa | Softs | -12,600 | -7.9% | +1,771 | -0.7% | 13th | 1,910wk | n/a | n/a | n/a |
-| Platinum | Metals | +3,510 | +3.1% | -883 | +4.1% | 11th | 1,912wk | n/a | n/a | n/a |
-| Feeder Cattle | Livestock | -5,647 | -9.9% | -3,391 | +1.2% | 6th | 1,913wk | n/a | n/a | n/a |
-| Wheat (HRW) | Grains | -35,484 | -12.1% | -2,528 | -0.7% | 5th | 1,913wk | n/a | n/a | n/a |
-| Palladium | Metals | -12,239 | -44.8% | +887 | -4.4% | 4th | 1,838wk | n/a | n/a | n/a |
-| Lean Hogs | Livestock | -80,531 | -25.2% | +3,231 | -1.9% | 2nd | 1,913wk | n/a | n/a | n/a |
-| Class III Milk | Livestock | -10,406 | -33.6% | +699 | -8.9% | 0th | 1,485wk | n/a | n/a | n/a |
+| Rough Rice | Grains | +4,391 | +29.2% | -462 | +0.2% | 92nd | 1,876wk | n/a | n/a | n/a |
+| Gold | Metals | +168,557 | +46.1% | +8,297 | +3.6% | 92nd | 1,913wk | n/a | n/a | n/a |
+| Soybean Meal | Grains | +140,733 | +25.4% | -24,489 | -2.9% | 90th | 1,914wk | n/a | n/a | n/a |
+| Cotton | Softs | +93,776 | +26.7% | +10,370 | +0.2% | 82nd | 1,912wk | n/a | n/a | n/a |
+| RBOB Gasoline | Energy | +69,946 | +20.1% | +2,434 | +7.5% | 76th | 1,912wk | n/a | n/a | n/a |
+| Soybeans | Grains | +140,302 | +14.0% | -13,711 | +0.3% | 57th | 1,914wk | n/a | n/a | n/a |
+| Copper | Metals | +13,729 | +4.6% | +1,978 | +3.1% | 50th | 1,913wk | n/a | n/a | n/a |
+| Sugar | Softs | +111,317 | +10.0% | -4,176 | -1.1% | 46th | 1,908wk | n/a | n/a | n/a |
+| NY Harbor ULSD | Energy | +6,221 | +2.2% | -303 | +5.6% | 43rd | 1,911wk | n/a | n/a | n/a |
+| Coffee | Softs | +6,852 | +5.0% | +877 | +1.4% | 41st | 1,908wk | n/a | n/a | n/a |
+| Soybean Oil | Grains | +18,455 | +3.0% | -5,572 | +0.4% | 39th | 1,914wk | n/a | n/a | n/a |
+| WTI Crude | Energy | +28,824 | +1.6% | -13,086 | -1.5% | 28th | 1,912wk | n/a | n/a | n/a |
+| Silver | Metals | +13,527 | +12.0% | +900 | -1.6% | 27th | 1,913wk | n/a | n/a | n/a |
+| Live Cattle | Livestock | +12,294 | +4.1% | -5,150 | +2.3% | 22nd | 1,914wk | n/a | n/a | n/a |
+| Wheat (SRW) | Grains | -61,210 | -11.1% | -370 | +7.3% | 20th | 1,914wk | n/a | n/a | n/a |
+| Corn | Grains | -79,595 | -4.3% | -75,656 | +2.6% | 18th | 1,914wk | n/a | n/a | n/a |
+| Natural Gas | Energy | -245,678 | -16.3% | +8,853 | -3.3% | 15th | 1,810wk | n/a | n/a | n/a |
+| Cocoa | Softs | -14,770 | -8.7% | -2,170 | +6.0% | 12th | 1,911wk | n/a | n/a | n/a |
+| Platinum | Metals | +1,979 | +1.9% | -1,531 | -8.6% | 10th | 1,913wk | n/a | n/a | n/a |
+| Feeder Cattle | Livestock | -5,308 | -9.3% | +339 | -0.6% | 7th | 1,914wk | n/a | n/a | n/a |
+| Palladium | Metals | -13,202 | -44.4% | -963 | +8.6% | 4th | 1,839wk | n/a | n/a | n/a |
+| Wheat (HRW) | Grains | -37,367 | -12.8% | -1,883 | -0.7% | 4th | 1,914wk | n/a | n/a | n/a |
+| Lean Hogs | Livestock | -66,888 | -20.5% | +13,643 | +1.8% | 3rd | 1,914wk | n/a | n/a | n/a |
+| Class III Milk | Livestock | -10,323 | -31.8% | +83 | +4.7% | 1st | 1,486wk | n/a | n/a | n/a |
 
 ---
 
